@@ -3,4 +3,5 @@
 * [[Palettes Tab]]
 * [[Extra Tab]]
 * [[Graphics Tab]]
+* [[Debug Tab]]
 * [[Main View]]
