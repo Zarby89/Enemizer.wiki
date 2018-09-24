@@ -1,0 +1,6 @@
+* [[Enemies Tab]]
+* [[Bosses Tab]]
+* [[Palettes Tab]]
+* [[Extra Tab]]
+* [[Graphics Tab]]
+* [[Main View]]
